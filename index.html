@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="fr-CA">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Clothing City Local | Boutique de vêtements à Vancouver</title>
+    <meta name="description" content="Clothing City Local est une boutique en ligne basée à Vancouver proposant des vêtements modernes, durables et faciles à porter au quotidien.">
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Aller au contenu</a>
+
+    <header class="site-header" data-header>
+      <div class="container nav-shell">
+        <a class="brand" href="#accueil" aria-label="Accueil Clothing City Local">
+          <span class="brand-mark">CC</span>
+          <span>Clothing City Local</span>
+        </a>
+
+        <button class="nav-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="primary-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span class="sr-only">Ouvrir le menu</span>
+        </button>
+
+        <nav class="primary-nav" id="primary-menu" data-menu>
+          <a href="#accueil" aria-current="page">Accueil</a>
+          <a href="#a-propos">À propos</a>
+          <a href="#catalogue">Produits</a>
+          <a href="#avis">Témoignages</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button class="cart-button" type="button" data-cart-open>Panier <span data-cart-count>0</span></button>
+          <div class="language-switch" aria-label="Choix de langue">
+            <button type="button" data-lang-switch="fr" class="is-active">FR</button>
+            <button type="button" data-lang-switch="en">EN</button>
+          </div>
+          <a class="button button-small" href="#catalogue">Acheter</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="accueil">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Boutique en ligne locale à Vancouver</p>
+            <h1>Des essentiels mode soignés, livrés vite dans la ville.</h1>
+            <p class="hero-text">Clothing City Local réunit des vêtements modernes, confortables et polyvalents pour créer une garde-robe élégante sans complication.</p>
+            <div class="hero-actions">
+              <a class="button" href="#catalogue">Magasiner la collection</a>
+              <a class="button button-secondary" href="tel:+16045550192">Appeler la boutique</a>
+            </div>
+            <div class="trust-row" aria-label="Avantages de la boutique">
+              <span>Livraison locale dès 8 $</span>
+              <span>Retours 30 jours</span>
+              <span>Paiement sécurisé</span>
+            </div>
+          </div>
+          <div class="hero-media reveal">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=82" alt="Cliente dans une boutique de vêtements moderne à Vancouver">
+            <div class="floating-note">
+              <strong>Nouvelle saison</strong>
+              <span>Pièces urbaines, coupes nettes et matières confortables.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro-section">
+        <div class="container split-layout">
+          <div class="section-copy reveal">
+            <p class="eyebrow">Clair, local, fiable</p>
+            <h2>Une boutique pensée pour magasiner mieux, pas plus.</h2>
+            <p>Depuis Vancouver, nous sélectionnons des vêtements qui combinent style professionnel, confort quotidien et qualité durable. Chaque produit est présenté avec des photos claires, des détails utiles et des options simples.</p>
+          </div>
+          <div class="stats-grid reveal" aria-label="Statistiques de Clothing City Local">
+            <div><strong>4.9/5</strong><span>Avis clients</span></div>
+            <div><strong>24 h</strong><span>Préparation locale</span></div>
+            <div><strong>30 j</strong><span>Retours faciles</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section muted-section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Produits principaux</p>
+            <h2>Les catégories les plus demandées</h2>
+            <p>Des vêtements faciles à agencer pour le travail, les sorties et les journées actives à Vancouver.</p>
+          </div>
+          <div class="category-grid">
+            <a class="category-card reveal" href="#catalogue" data-home-category="vestes">
+              <img src="https://images.unsplash.com/photo-1520975922284-9d516063154d?auto=format&fit=crop&w=900&q=80" alt="Vestes modernes pour femme">
+              <span>Vestes</span>
+            </a>
+            <a class="category-card reveal" href="#catalogue" data-home-category="hauts">
+              <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=900&q=80" alt="Hauts et chemises pliés en boutique">
+              <span>Hauts</span>
+            </a>
+            <a class="category-card reveal" href="#catalogue" data-home-category="accessoires">
+              <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80" alt="Accessoires mode élégants">
+              <span>Accessoires</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="a-propos">
+        <div class="container page-hero-grid">
+          <div class="section-copy reveal">
+            <p class="eyebrow">Notre histoire</p>
+            <h2>Une boutique de Vancouver pour des vêtements simples à aimer.</h2>
+            <p>Clothing City Local est née d’une idée claire : offrir une sélection de vêtements élégants, accessibles et durables, sans rendre l’achat compliqué.</p>
+            <p>Fondée à Vancouver, la boutique a commencé comme un service de sélection personnalisée pour des clients qui voulaient des pièces fiables sans courir plusieurs magasins.</p>
+          </div>
+          <img class="page-hero-image reveal" src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1100&q=82" alt="Équipe de boutique mode préparant une collection de vêtements">
+        </div>
+      </section>
+
+      <section class="section muted-section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Mission et valeurs</p>
+            <h2>Une expérience claire, rapide et humaine.</h2>
+            <p>Aider les clients de Vancouver à acheter moins au hasard et mieux au quotidien, avec des produits bien présentés et un service local attentif.</p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card reveal"><span class="feature-icon">01</span><h3>Clarté</h3><p>Des fiches produits précises, des prix visibles et des politiques faciles à comprendre.</p></article>
+            <article class="feature-card reveal"><span class="feature-icon">02</span><h3>Qualité utile</h3><p>Des pièces polyvalentes choisies pour leur confort, leur tenue et leur capacité à durer.</p></article>
+            <article class="feature-card reveal"><span class="feature-icon">03</span><h3>Service local</h3><p>Une équipe joignable, attentive et proche des besoins des clients de la région.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Équipe</p>
+            <h2>Des conseils humains derrière la boutique</h2>
+          </div>
+          <div class="team-grid">
+            <article class="team-card reveal"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=80" alt="Portrait de Sophie, styliste chez Clothing City Local"><h3>Sophie Chen</h3><p>Styliste principale</p></article>
+            <article class="team-card reveal"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80" alt="Portrait de Noah, responsable expérience client"><h3>Noah Martin</h3><p>Expérience client</p></article>
+            <article class="team-card reveal"><img src="https://images.unsplash.com/photo-1548142813-c348350df52b?auto=format&fit=crop&w=700&q=80" alt="Portrait de Lena, acheteuse mode"><h3>Lena Patel</h3><p>Sélection produits</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section muted-section" id="catalogue">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Catalogue en ligne</p>
+            <h2>Magasinez les essentiels Clothing City Local.</h2>
+            <p>Prix en dollars canadiens. Livraison locale à Vancouver dès 8 $ et gratuite dès 150 $ d’achat.</p>
+          </div>
+          <div class="shop-toolbar reveal" aria-label="Filtres du catalogue">
+            <label class="search-field">
+              <span>Recherche</span>
+              <input type="search" data-search placeholder="Rechercher une veste, robe, sac...">
+            </label>
+            <div class="filter-group" data-filters>
+              <button type="button" class="filter-button is-active" data-category="tous">Tous</button>
+              <button type="button" class="filter-button" data-category="vestes">Vestes</button>
+              <button type="button" class="filter-button" data-category="hauts">Hauts</button>
+              <button type="button" class="filter-button" data-category="pantalons">Pantalons</button>
+              <button type="button" class="filter-button" data-category="robes">Robes</button>
+              <button type="button" class="filter-button" data-category="accessoires">Accessoires</button>
+            </div>
+          </div>
+          <div class="product-grid" data-product-list></div>
+          <p class="empty-state" data-empty-state hidden>Aucun produit ne correspond à votre recherche.</p>
+        </div>
+      </section>
+
+      <section class="section" id="retours">
+        <div class="container policy-grid">
+          <article class="policy-card reveal"><h2>Frais de livraison</h2><p>Livraison locale à Vancouver : 8 $. Gratuite dès 150 $ avant taxes. Ramassage en boutique disponible sur demande.</p></article>
+          <article class="policy-card reveal"><h2>Politique de retour</h2><p>Retours acceptés dans les 30 jours si l’article est non porté, avec étiquette et preuve d’achat. Les articles en solde finale ne sont pas remboursables.</p></article>
+          <article class="policy-card reveal"><h2>Paiement en ligne</h2><p>Cette version client inclut un checkout de démonstration prêt à brancher à Stripe, Square ou Shopify Payments selon la plateforme choisie.</p></article>
+        </div>
+      </section>
+
+      <section class="section why-section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Pourquoi nous choisir</p>
+            <h2>Une expérience d’achat rassurante de bout en bout</h2>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card reveal"><span class="feature-icon">01</span><h3>Sélection locale</h3><p>Des pièces choisies pour le rythme de Vancouver : pluie, travail, sorties et mobilité urbaine.</p></article>
+            <article class="feature-card reveal"><span class="feature-icon">02</span><h3>Infos transparentes</h3><p>Prix, tailles, couleurs, livraison et retours sont visibles avant l’achat.</p></article>
+            <article class="feature-card reveal"><span class="feature-icon">03</span><h3>Service humain</h3><p>Besoin d’aide pour une taille ou un cadeau? Notre équipe répond rapidement.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section muted-section" id="avis">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Avis clients</p>
+            <h2>Ils magasinent local avec confiance</h2>
+          </div>
+          <div class="testimonial-grid">
+            <figure class="testimonial-card reveal"><blockquote>Commande prête le lendemain, photos fidèles et veste parfaite pour le bureau. Très belle expérience.</blockquote><figcaption>Amélie R. · Kitsilano</figcaption></figure>
+            <figure class="testimonial-card reveal"><blockquote>J’ai demandé conseil pour la taille et la réponse était claire. Le retour aurait été simple, mais je n’en ai pas eu besoin.</blockquote><figcaption>Marc L. · Mount Pleasant</figcaption></figure>
+            <figure class="testimonial-card reveal"><blockquote>Le site est facile à utiliser et la livraison locale est rapide. Les basics tiennent bien après lavage.</blockquote><figcaption>Nadia S. · Downtown Vancouver</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section faq-section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">FAQ</p>
+            <h2>Questions fréquentes</h2>
+          </div>
+          <div class="faq-list">
+            <details class="reveal"><summary>Les tailles sont-elles standard canadiennes?</summary><p>Oui. Chaque fiche produit affiche les tailles disponibles. Pour une hésitation entre deux tailles, écrivez-nous avant de commander.</p></details>
+            <details class="reveal"><summary>Puis-je récupérer ma commande en boutique?</summary><p>Oui, le ramassage est possible au 1128 Robson Street pendant les heures d’ouverture.</p></details>
+            <details class="reveal"><summary>Comment fonctionne le paiement?</summary><p>Le checkout actuel est une démonstration prête à connecter à une passerelle de paiement sécurisée.</p></details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section checkout-section muted-section" id="checkout">
+        <div class="container checkout-grid">
+          <form class="form-card reveal" data-checkout-form>
+            <h2>Finaliser la commande</h2>
+            <label>Nom complet<input type="text" name="name" autocomplete="name" required></label>
+            <label>Courriel<input type="email" name="email" autocomplete="email" required></label>
+            <label>Téléphone<input type="tel" name="phone" autocomplete="tel" required></label>
+            <label>Adresse de livraison<input type="text" name="address" autocomplete="street-address" required></label>
+            <div class="form-row">
+              <label>Ville<input type="text" name="city" value="Vancouver" required></label>
+              <label>Code postal<input type="text" name="postal" autocomplete="postal-code" required></label>
+            </div>
+            <label>Méthode de livraison
+              <select name="shipping">
+                <option>Livraison locale - 8 $</option>
+                <option>Ramassage en boutique - Gratuit</option>
+              </select>
+            </label>
+            <button class="button full-button" type="submit">Payer maintenant</button>
+            <p class="form-note" data-checkout-note hidden>Commande de démonstration confirmée. Aucun paiement réel n’a été traité.</p>
+          </form>
+          <aside class="order-summary reveal" aria-label="Résumé de commande">
+            <h2>Résumé</h2>
+            <div data-checkout-items class="checkout-items"></div>
+            <div class="cart-summary">
+              <div><span>Sous-total</span><strong data-checkout-subtotal>0,00 $</strong></div>
+              <div><span>Livraison</span><strong data-checkout-shipping>8,00 $</strong></div>
+              <div class="cart-total"><span>Total</span><strong data-checkout-total>0,00 $</strong></div>
+            </div>
+            <a class="button button-secondary full-button" href="#catalogue">Ajouter des produits</a>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section contact-page-section" id="contact">
+        <div class="container contact-grid">
+          <form class="form-card reveal" data-contact-form>
+            <h2>Formulaire de contact</h2>
+            <label>Nom complet<input type="text" name="name" autocomplete="name" required></label>
+            <label>Courriel<input type="email" name="email" autocomplete="email" required></label>
+            <label>Téléphone<input type="tel" name="phone" autocomplete="tel"></label>
+            <label>Message<textarea name="message" rows="5" required></textarea></label>
+            <button class="button full-button" type="submit">Envoyer le message</button>
+            <p class="form-note" data-form-note hidden>Merci! Votre message est prêt à être envoyé.</p>
+          </form>
+          <div class="contact-details reveal">
+            <h2>Coordonnées</h2>
+            <div class="detail-item"><strong>Téléphone</strong><a href="tel:+16045550192">+1 604 555 0192</a></div>
+            <div class="detail-item"><strong>Courriel</strong><a href="mailto:bonjour@clothingcitylocal.ca">bonjour@clothingcitylocal.ca</a></div>
+            <div class="detail-item"><strong>Adresse</strong><span>1128 Robson Street, Vancouver, BC V6E 1B2</span></div>
+            <div class="detail-item"><strong>Heures d’ouverture</strong><span>Lun - Ven : 10 h - 19 h<br>Sam : 10 h - 18 h<br>Dim : 11 h - 16 h</span></div>
+            <div class="social-links large-socials"><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">Pinterest</a></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section muted-section">
+        <div class="container map-grid">
+          <div class="section-copy reveal">
+            <p class="eyebrow">Point de service</p>
+            <h2>Au cœur de Vancouver</h2>
+            <p>Utilisez la carte pour planifier un ramassage, un retour ou une visite rapide à notre point de service.</p>
+          </div>
+          <div class="map-frame reveal" aria-label="Carte Google Maps de Clothing City Local">
+            <iframe title="Carte de Clothing City Local à Vancouver" src="https://www.google.com/maps?q=1128%20Robson%20Street%20Vancouver%20BC&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand footer-brand" href="#accueil"><span class="brand-mark">CC</span><span>Clothing City Local</span></a>
+          <p>Boutique en ligne de vêtements modernes, basée à Vancouver, avec livraison locale et retours simples.</p>
+        </div>
+        <div>
+          <h2>Coordonnées</h2>
+          <p><a href="tel:+16045550192">+1 604 555 0192</a></p>
+          <p><a href="mailto:bonjour@clothingcitylocal.ca">bonjour@clothingcitylocal.ca</a></p>
+          <p>1128 Robson Street, Vancouver, BC V6E 1B2</p>
+        </div>
+        <div>
+          <h2>Liens rapides</h2>
+          <a href="#a-propos">À propos</a>
+          <a href="#catalogue">Produits</a>
+          <a href="#checkout">Checkout</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div>
+          <h2>Heures</h2>
+          <p>Lun - Ven : 10 h - 19 h</p>
+          <p>Sam : 10 h - 18 h</p>
+          <p>Dim : 11 h - 16 h</p>
+          <div class="social-links"><a href="#">Instagram</a><a href="#">Facebook</a></div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© 2026 Clothing City Local. Tous droits réservés.</p>
+        <p><a href="#retours">Politique de retour</a> · <a href="#checkout">Conditions générales</a></p>
+      </div>
+    </footer>
+
+    <aside class="cart-drawer" data-cart-drawer aria-hidden="true">
+      <div class="cart-panel" role="dialog" aria-modal="true" aria-label="Panier d’achat">
+        <div class="cart-header">
+          <h2>Votre panier</h2>
+          <button type="button" class="icon-button" data-cart-close aria-label="Fermer le panier">×</button>
+        </div>
+        <div data-cart-items class="cart-items"></div>
+        <div class="cart-summary">
+          <div><span>Sous-total</span><strong data-cart-subtotal>0,00 $</strong></div>
+          <div><span>Livraison estimée</span><strong data-cart-shipping>8,00 $</strong></div>
+          <div class="cart-total"><span>Total</span><strong data-cart-total>0,00 $</strong></div>
+        </div>
+        <a class="button full-button" href="#checkout" data-cart-close>Passer au paiement</a>
+      </div>
+    </aside>
+
+    <script src="script.js"></script>
+  </body>
+</html>
